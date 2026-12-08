@@ -1,5 +1,11 @@
 # cipdb_arquitectura_m
 
+## Archivos del repositorio
+
+[Dataset](datos/ensayo_m.csv)
+
+[Infome](memoria_m.md)
+
  Copyright 2026 Claudia Frías Cabello
 
    Licensed under the Apache License, Version 2.0 (the "License");
